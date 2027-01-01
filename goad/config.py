@@ -42,6 +42,8 @@ class Config:
 
         config.add_section('azure')
         config.set('azure', 'az_location', 'westeurope')
+        config.set('azure', '; restrict jumpbox ssh to a cidr (ex: 1.2.3.4/32), * = any')
+        config.set('azure', 'az_ssh_allowed_cidr', '*')
 
         config.add_section('proxmox')
         config.set('proxmox', 'pm_api_url', 'https://192.168.1.1:8006/api2/json')

@@ -39,7 +39,7 @@
   windows_version    = "latest"
   private_ip_address = "{{ip_range}}.22"
   password           = "NgtI75cKV+Pu"
-  size               = "Standard_B2s"
+  size               = "Standard_D2as_v4" # BS family quota is capped at 10 vCPU per region: 4 dc/srv + jumpbox fill it
 }
 "srv03" = {
   name               = "srv03"
